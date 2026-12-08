@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-labelledby="title desc">
+<title id="title">Heat flow across an interface</title>
+<desc id="desc">Original schematic showing a vibration approaching an interface and partially transmitting and scattering.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1L7 4L1 7" fill="none" stroke="context-stroke" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="20" y="34" width="600" height="270" rx="22" fill="#eef5f1"/>
+<path d="M330 34h268q22 0 22 22v226q0 22-22 22H330Z" fill="#eaf0f6"/>
+<path d="M330 34v270" fill="none" stroke="#718984" stroke-width="2.5" stroke-dasharray="7 7"/>
+<g fill="none" stroke-width="4" stroke-linecap="round" marker-end="url(#arrow)">
+<path d="M68 162q13-19 26 0t26 0t26 0t26 0t26 0t26 0t26 0t26 0h24" stroke="#a64b34"/>
+<path d="M357 162q16-14 32 0t32 0t32 0t32 0t32 0t32 0h27" stroke="#315979"/>
+<path d="M299 189q-15 0-23 13t-23 13t-23 13t-23 13l-21 12" stroke="#326e60"/>
+</g>
+<g fill="#203c40" font-family="system-ui,sans-serif" text-anchor="middle" font-size="24">
+<text x="330" y="78">Interface</text>
+<text x="158" y="123">Incoming vibration</text>
+<text x="481" y="123">Transmitted</text>
+<text x="134" y="263">Scattered</text>
+</g>
+</svg>

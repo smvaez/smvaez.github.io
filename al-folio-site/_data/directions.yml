@@ -1,15 +1,14 @@
 - id: transport
-  title: Transport Phenomena in Materials
-  question: How does geometry steer heat and electron waves?
-  image: graphene.webp
-  alt: Three geometries of red and blue electrostatic circles in graphene, with opposing propagation arrows.
-  caption: Square, staggered and triangular arrays of electrostatic barriers and wells. Published schematic, not a simulated
-    wave-packet density.
-  key: vaez2026_245412
-  ref: Rakhimov et al. · Phys. Rev. B 114, 245412 (2026) · Fig. 1 · extracted and resized
-  body: We study how dimensionality, geometry and interfaces affect the transport of heat and electrons. In patterned graphene,
-    geometry and the order of barriers and wells can change the directional transmission of Dirac wave packets. In carbon-nanotube
-    bundles, the focus is on how curvature and van der Waals contacts affect heat flow.
+  title: Nanoscale Heat Transport
+  question: How do interfaces, defects and geometry reshape heat flow?
+  image: heat-transport.svg
+  alt: Schematic showing vibrational energy approaching an interface, with transmitted and scattered waves.
+  caption: 'Conceptual schematic: vibrational energy can transmit through or scatter at an interface. The drawing is not a simulation result.'
+  ref: Original schematic
+  original: true
+  body: A central focus of our group is nanoscale heat transport. We study how phonons carry heat and how interfaces,
+    defects and geometry reshape heat flow. In carbon-nanotube bundles, for example, we investigate how tube curvature
+    and van der Waals contacts affect thermal transport.
   related: 10.1038/s41598-022-22641-y
   related_label: Thermal transport in nanotube bundles
 - id: discovery

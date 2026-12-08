@@ -11,7 +11,7 @@ description: Computational physics, materials science and statistical physics at
 <p class="eyebrow"><span class="dot"></span> UNIVERSITY OF TEHRAN · DEPARTMENT OF PHYSICS</p>
 <h1>S. Mehdi<br>Vaez Allaei</h1>
 <p class="identity">Associate Professor of Physics, University of Tehran<br>Resident Researcher, School of Quantum Physics and Matter, Institute for Research in Fundamental Sciences (IPM)</p>
-<p class="lede">I study how structure, interfaces and disorder shape the way materials transport heat, respond to stress and form collective patterns. My work combines atomistic simulations, first-principles calculations and statistical physics.</p>
+<p class="lede">A central focus of our group is nanoscale heat transport: how phonons carry heat and how interfaces, defects and geometry reshape heat flow. We also study how materials respond to stress and how collective patterns form, using atomistic simulations, first-principles calculations and statistical physics.</p>
 <p>I earned my PhD in condensed matter physics at the Institute for Advanced Studies in Basic Sciences (IASBS), studying wave propagation in heterogeneous porous media. I was an ICTP Regular Associate from 2015 to 2021.</p>
 <div class="actions"><a class="button" href="#directions">Explore the research <span aria-hidden="true">↓</span></a><a href="https://orcid.org/0000-0002-4713-3818">ORCID</a><a href="https://profile.ut.ac.ir/en/~smvaez/">Contact via University of Tehran</a><a href="https://scholar.google.com/citations?user=ZN7VZN3-O-UC&amp;hl=en">Google Scholar</a></div>
 </div>
@@ -25,12 +25,12 @@ description: Computational physics, materials science and statistical physics at
 <section class="wrap intro" id="directions" aria-labelledby="directions-heading">
 <p class="eyebrow">RESEARCH PORTFOLIO</p>
 <h2 id="directions-heading">Four scientific directions</h2>
-<p class="section-note">Each direction starts with a physical question and an illustration from a published study.</p>
+<p class="section-note">Each direction starts with a physical question and an illustration.</p>
 <div class="cards">
 {% for d in site.data.directions %}
 <article class="card {{ d.id }}">
   <a class="card-visual" href="{{ '/research/' | relative_url }}#{{ d.id }}" aria-label="Explore {{ d.title }}"><img src="{{ '/assets/img/research/' | append: d.image | relative_url }}" alt="{{ d.alt }}"></a>
-  <div class="card-body"><p class="eyebrow muted">0{{ forloop.index }}</p><h3><a href="{{ '/research/' | relative_url }}#{{ d.id }}">{{ d.title }}</a></h3><p>{{ d.question }}</p><p class="mini">{{ d.ref }} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></div>
+  <div class="card-body"><p class="eyebrow muted">0{{ forloop.index }}</p><h3><a href="{{ '/research/' | relative_url }}#{{ d.id }}">{{ d.title }}</a></h3><p>{{ d.question }}</p><p class="mini">{{ d.ref }}{% unless d.original %} · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>{% endunless %}</p></div>
 </article>
 {% endfor %}
 </div>
