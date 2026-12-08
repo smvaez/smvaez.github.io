@@ -41,3 +41,8 @@ description: Computational physics, materials science and statistical physics at
 <div class="publications">{% bibliography --query @*[selected=true] %}</div>
 <a class="plain-link" href="{{ '/publications/' | relative_url }}">See all selected publications →</a>
 </section>
+
+<section class="wrap excerpts" id="international-activities" aria-labelledby="international-heading">
+<h2 id="international-heading">International Activities</h2>
+<p>I served on the International Advisory Board for Dynamics Days Central Asia and Caucasus (DDCAC) in <a href="https://ddcac8.las.uz/organizers.shtml">Bukhara (2023)</a> and <a href="https://physics-congress.kz/dynamics_days">Astana (2026)</a>. The Bukhara programme lists my invited talk, <a href="https://ddcac8.las.uz/program.shtml">“Anisotropic Nanoscale Heat Transport.”</a></p>
+</section>
