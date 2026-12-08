@@ -12,6 +12,7 @@ description: Computational physics, materials science and statistical physics at
 <h1>S. Mehdi<br>Vaez Allaei</h1>
 <p class="identity">Associate Professor of Physics, University of Tehran<br>Resident Researcher, School of Quantum Physics and Matter, Institute for Research in Fundamental Sciences (IPM)</p>
 <p class="lede">I study how structure, interfaces and disorder shape the way materials transport heat, respond to stress and form collective patterns. My work combines atomistic simulations, first-principles calculations and statistical physics.</p>
+<p>I earned my PhD in condensed matter physics at the Institute for Advanced Studies in Basic Sciences (IASBS), studying wave propagation in heterogeneous porous media. I was an ICTP Regular Associate from 2015 to 2021.</p>
 <div class="actions"><a class="button" href="#directions">Explore the research <span aria-hidden="true">↓</span></a><a href="https://orcid.org/0000-0002-4713-3818">ORCID</a><a href="https://profile.ut.ac.ir/en/~smvaez/">University of Tehran profile</a><a href="https://scholar.google.com/citations?user=ZN7VZN3-O-UC&amp;hl=en">Google Scholar</a><a href="mailto:smvaez@ut.ac.ir">Email</a></div>
 </div>
 <aside class="methods" aria-label="Methods used across the research group">
