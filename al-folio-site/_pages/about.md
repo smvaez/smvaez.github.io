@@ -12,7 +12,7 @@ description: Computational physics, materials science and statistical physics at
 <h1>S. Mehdi<br>Vaez Allaei</h1>
 <p class="identity">Associate Professor of Physics, University of Tehran<br>Resident Researcher, School of Quantum Physics and Matter, Institute for Research in Fundamental Sciences (IPM)</p>
 <p class="lede">I study how structure, interfaces and disorder shape the way materials transport heat, respond to stress and form collective patterns. My work combines atomistic simulations, first-principles calculations and statistical physics.</p>
-<div class="actions"><a class="button" href="#directions">Explore the research <span aria-hidden="true">↓</span></a><a href="https://orcid.org/0000-0002-4713-3818">ORCID</a><a href="https://scholar.google.com/citations?user=ZN7VZN3-O-UC&amp;hl=en">Google Scholar</a><a href="mailto:smvaez@ut.ac.ir">Email</a></div>
+<div class="actions"><a class="button" href="#directions">Explore the research <span aria-hidden="true">↓</span></a><a href="https://orcid.org/0000-0002-4713-3818">ORCID</a><a href="https://profile.ut.ac.ir/en/~smvaez/">University of Tehran profile</a><a href="https://scholar.google.com/citations?user=ZN7VZN3-O-UC&amp;hl=en">Google Scholar</a><a href="mailto:smvaez@ut.ac.ir">Email</a></div>
 </div>
 <aside class="methods" aria-label="Methods used across the research group">
 <p class="eyebrow">CROSS-CUTTING METHODS</p>
@@ -39,11 +39,4 @@ description: Computational physics, materials science and statistical physics at
 <h2>Recent papers</h2>
 <div class="publications">{% bibliography --query @*[selected=true] %}</div>
 <a class="plain-link" href="{{ '/publications/' | relative_url }}">See all selected publications →</a>
-</section>
-
-<section class="wrap excerpts">
-<p class="eyebrow">RESEARCH SOFTWARE</p>
-<h2>LAMMPS-CentForce</h2>
-<p>A source extension that adds the <code>centforce</code> bond style to LAMMPS.</p>
-<a class="plain-link" href="https://github.com/smvaez/LAMMPS-CentForce">View the GitHub repository →</a>
 </section>

@@ -1,21 +1,16 @@
 ---
-layout: academic
-title: "Software"
+layout: null
 permalink: /software/
-nav: true
-nav_order: 4
-description: "Public research software and companion code."
+sitemap: false
 ---
-
-
-## LAMMPS-CentForce
-
-A LAMMPS source extension providing the `centforce` bond style, with companion atom styles and an installation script. The repository is licensed under GPL-3.0. Compatibility with current LAMMPS releases has not been tested for this site.
-
-[View LAMMPS-CentForce on GitHub ↗](https://github.com/smvaez/LAMMPS-CentForce)
-
-## SuperConNet
-
-Public companion code for research on physics-informed prediction of superconducting transition temperatures.
-
-[Companion repository ↗](https://github.com/ehsanab550/PIML_superconductivity) · [Associated paper ↗](https://doi.org/10.1016/j.mtphys.2025.101971)
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0;url={{ '/group/' | relative_url }}">
+<title>Group · S. Mehdi Vaez Allaei</title>
+</head>
+<body><p>Continue to the <a href="{{ '/group/' | relative_url }}">Group page</a>.</p></body>
+</html>
