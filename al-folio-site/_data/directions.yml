@@ -1,0 +1,56 @@
+- id: transport
+  title: Transport Phenomena in Materials
+  question: How does geometry steer heat and electron waves?
+  image: graphene.webp
+  alt: Three geometries of red and blue electrostatic circles in graphene, with opposing propagation arrows.
+  caption: Square, staggered and triangular arrays of electrostatic barriers and wells. Published schematic, not a simulated
+    wave-packet density.
+  key: vaez2026_245412
+  ref: Rakhimov et al. · Phys. Rev. B 114, 245412 (2026) · Fig. 1 · extracted and resized
+  body: We study how dimensionality, geometry and interfaces affect the transport of heat and electrons. In patterned graphene,
+    geometry and the order of barriers and wells can change the directional transmission of Dirac wave packets. In carbon-nanotube
+    bundles, the focus is on how curvature and van der Waals contacts affect heat flow.
+  related: 10.1038/s41598-022-22641-y
+  related_label: Thermal transport in nanotube bundles
+- id: discovery
+  title: Computational Materials Discovery
+  question: Which candidate structures are worth testing?
+  image: lax.webp
+  alt: Three-dimensional layered LAX unit cell with red, blue and green atomic sites.
+  caption: 'A 3D illustration of the proposed layered LAX unit cell. Red: L sites; green: A sites; blue: X sites. Not an experimental
+    structure determination.'
+  key: vaez2025_lax
+  ref: Alibagheri et al. · InfoMat 7, e12664 (2025) · Fig. 1E · panel extracted and resized
+  body: We combine crystal-structure prediction, first-principles calculations and data-driven screening to identify candidate
+    compounds. In the LAX study, the search targeted layered structures related to MAX phases. A parallel line examines square–octagon
+    Haeckelites, where changing the network of bonds can change the electronic and optical response.
+  related: 10.1002/adfm.202402390
+  related_label: Square–octagon Haeckelites
+- id: mechanics
+  title: Interfaces, Defects and Mechanics
+  question: How do local rearrangements change failure?
+  image: iron.webp
+  alt: Atomistic snapshot of two crack regions in iron, connected by a green region of face-centered-cubic atomic structure.
+  caption: 'Molecular dynamics of two misaligned cracks in α-Fe at strain ≈ 0.082. Blue: bcc environment; green: fcc; white/light
+    regions: crack and other local environments.'
+  key: vaez2025_iron
+  ref: Nourbakhsh et al. · J. Appl. Phys. 138, 065107 (2025) · Fig. 10(c) · panel extracted and resized
+  body: We ask how interfaces, defects and structural changes control mechanical response. In α-Fe simulations, an evolving
+    face-centered-cubic region can connect the vicinity of two crack tips before the cracks meet. The broader question is
+    when such local transformations change the response of the whole system.
+  related: 10.1103/PhysRevE.85.021121
+  related_label: Roughness of fracture surfaces
+- id: complex
+  title: Statistical Physics and Complex Systems
+  question: How does collective order emerge from local rules?
+  image: graphyne.webp
+  alt: Simulation snapshots comparing fullerene arrangements on five graphyne lattices.
+  caption: Final simulated C₆₀ configurations on five graphyne substrates after 10 ns. The different pore geometries lead
+    to different patterns of collective assembly.
+  key: vaez2016_graphyne
+  ref: Ozmaian et al. · Sci. Rep. 6, 21910 (2016) · Fig. 6 · resized
+  body: We use disordered networks, granular packings and interacting particles to study emergent order. On graphyne, competition
+    between pore geometry and intermolecular interactions changes how fullerenes self-assemble. In granular packings, the
+    question is how the onset of crystalline order reshapes the interparticle force network.
+  related: 10.1103/PhysRevLett.113.148001
+  related_label: Mechanics of partially crystallized sphere packings

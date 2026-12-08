@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smvaez.github.io/sitemap.xml

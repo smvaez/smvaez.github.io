@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if site.private_review %}<meta name="robots" content="noindex,nofollow">{% endif %}
+  <title>{% if page.title != 'Home' %}{{ page.title | escape }} · {% endif %}S. Mehdi Vaez Allaei</title>
+  <meta name="description" content="{{ page.description | default: 'Computational physics and materials research at the University of Tehran.' | escape }}">
+  {% unless site.private_review %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endunless %}
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% if site.private_review %}<div class="review-strip">PRIVATE PROTOTYPE <span>·</span> For review only</div>{% endif %}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><span aria-hidden="true" class="mark">MV</span><span><b>Mehdi Vaez Allaei</b><small>Computational physics</small></span></a>
+    {% assign nav_items = site.pages | where: 'nav', true | sort: 'nav_order' %}
+    <nav class="wide-nav" aria-label="Main navigation">
+      {% for p in nav_items %}<a href="{{ p.url | relative_url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.nav_label | default: p.title }}</a>{% endfor %}
+    </nav>
+    <details class="mobile-nav"><summary>Menu</summary><nav aria-label="Mobile navigation">{% for p in nav_items %}<a href="{{ p.url | relative_url }}"{% if page.url == p.url %} aria-current="page"{% endif %}>{{ p.nav_label | default: p.title }}</a>{% endfor %}</nav></details>
+  </div>
+</header>
+<main id="main">
+{% if page.title != 'Home' %}<div class="wrap inner"><p class="eyebrow">MEHDI VAEZ ALLAEI · COMPUTATIONAL PHYSICS</p><h1>{{ page.title }}</h1>{% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}<div class="prose">{{ content }}</div></div>{% else %}{{ content }}{% endif %}
+</main>
+<footer><div class="wrap footer-inner"><span>S. Mehdi Vaez Allaei · University of Tehran</span><span><a href="{{ '/contact/' | relative_url }}">Contact</a> <span aria-hidden="true">·</span> <a href="mailto:smvaez@ut.ac.ir">smvaez@ut.ac.ir</a></span></div></footer>
+</body>
+</html>
